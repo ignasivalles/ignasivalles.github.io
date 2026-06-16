@@ -21,8 +21,6 @@ There are actually two pycnoclines. The shallow one, the seasonal pycnocline, fo
 ![MCA patterns of SSD and MLD](/assets/img/pycnocline2.png)
 *Linked patterns of surface density and main-pycnocline slope across the global ocean. The two dominant modes of co-variability (MCA1 and MCA2) capture how the surface and the upper-ocean structure vary together. Their time series track the ENSO cycle closely, confirming that interannual climate variability imprints all the way down to the pycnocline. Somavilla et al., 2026.*
 
-Annual, interannual and decadal climate variability reaches all the way down to the main pycnocline, leaving its fingerprint on the deep ocean's vertical structure. That much Somavilla et al. have now shown.
-
-But a fingerprint pressed into something as dynamic as the ocean does not simply sit there. As we initially mentioned, the pycnocline controls how the ocean stores and releases heat, how it feeds the surface with nutrients and oxygen, how it mediates the exchange between the ocean's interior and the atmosphere above. It is not a passive recorder.
+Annual, interannual and decadal climate variability reaches all the way down to the main pycnocline, leaving its fingerprint on the deep ocean's vertical structure. But a fingerprint pressed into something as dynamic as the ocean does not simply sit there. As we initially mentioned, the pycnocline controls how the ocean stores and releases heat, how it feeds the surface with nutrients and oxygen, how it mediates the exchange between the ocean's interior and the atmosphere above. It is not a passive recorder.
 So the question is open: if climate variability leaves its fingerprint on the main pycnocline, does that fingerprint return as a deep echo, shaping the very climate modes that shaped it?
 
