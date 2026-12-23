@@ -1,6 +1,7 @@
 /* ═══════════════════════════════════════════════
    Same visual language as surfclim and the AGL buoy site:
-   Open Sans, white background, slate text, thin rules, purple accent.
+   Open Sans, white page, slate text, thin rules, purple accent,
+   with the lilac top bar and footer of the original theme.
    Structure stays Beautiful Jekyll's; only the look changes.
    ═══════════════════════════════════════════════ */
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap');
@@ -32,8 +33,8 @@ a:hover, a:focus { color: var(--accent-dark); }
 .navbar-custom,
 .navbar-custom.top-nav-short,
 .navbar-custom.top-nav-short-permanent {
-  background: #fff;
-  border-bottom: 1px solid var(--border);
+  background: var(--navbar-col);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
   padding: 0 24px;
   min-height: var(--bar-h);
   transition: box-shadow 0.2s;
@@ -48,7 +49,7 @@ a:hover, a:focus { color: var(--accent-dark); }
   line-height: var(--bar-h);
 }
 .navbar-custom .navbar-brand:hover,
-.navbar-custom .navbar-brand:focus { color: var(--accent); }
+.navbar-custom .navbar-brand:focus { color: #fff; }
 .navbar-custom .navbar-nav .nav-item {
   text-transform: none;
   letter-spacing: 0;
@@ -57,13 +58,13 @@ a:hover, a:focus { color: var(--accent-dark); }
 .navbar-custom .navbar-nav .nav-link {
   font-weight: 600;
   color: var(--text);
-  opacity: 0.6;
+  opacity: 0.75;
   border-bottom: 2px solid transparent;
   transition: opacity 0.2s, border-color 0.2s;
 }
 .navbar-custom .navbar-nav .nav-link:hover,
 .navbar-custom .navbar-nav .nav-link:focus { color: var(--text); opacity: 1; }
-.navbar-custom .navbar-nav .nav-link.active { opacity: 1; border-bottom-color: var(--accent); }
+.navbar-custom .navbar-nav .nav-link.active { opacity: 1; border-bottom-color: var(--text); }
 .navbar-custom .nav-item.dropdown.show,
 .navbar-custom .nav-item.dropdown:hover { background: none; }
 .navbar-custom .nav-item.dropdown .dropdown-menu {
@@ -86,7 +87,7 @@ a:hover, a:focus { color: var(--accent-dark); }
   color: var(--accent);
 }
 .navbar-custom .navbar-toggler { border: 0; padding: 4px 6px; margin: 8px 0; }
-.navbar-custom .navbar-toggler[aria-expanded="true"] { background: var(--bg-card); }
+.navbar-custom .navbar-toggler[aria-expanded="true"] { background: rgba(255, 255, 255, 0.3); }
 
 @media (min-width: 1200px) {
   .navbar-custom,
@@ -102,9 +103,9 @@ a:hover, a:focus { color: var(--accent-dark); }
 }
 @media (max-width: 1199px) {
   .navbar-custom { padding: 0 16px; }
-  .navbar-custom .navbar-collapse { border-top: 1px solid var(--border); margin: 0 -16px; }
-  .navbar-custom .navbar-nav .nav-link { opacity: 0.8; padding: 10px 16px; border-bottom: 0; }
-  .navbar-custom .navbar-nav .nav-link.active { box-shadow: inset 3px 0 0 var(--accent); }
+  .navbar-custom .navbar-collapse { border-top: 1px solid rgba(0, 0, 0, 0.08); margin: 0 -16px; }
+  .navbar-custom .navbar-nav .nav-link { opacity: 0.85; padding: 10px 16px; border-bottom: 0; }
+  .navbar-custom .navbar-nav .nav-link.active { box-shadow: inset 3px 0 0 var(--text); }
   .navbar-custom .nav-item.dropdown .dropdown-menu { border: 0; box-shadow: none; border-radius: 0; }
   .navbar-custom .nav-item.dropdown .dropdown-menu .dropdown-item { padding-left: 32px; }
 }
@@ -240,8 +241,8 @@ nav.top-nav-short-permanent ~ header > .intro-header { margin: calc(var(--bar-h)
 
 /* ---------- footer ---------- */
 footer {
-  background: #fff;
-  border-top: 1px solid var(--border);
+  background: var(--footer-col);
+  border-top: 0;
   padding: 28px 0 32px;
   margin-top: 56px;
 }
@@ -251,13 +252,13 @@ footer {
   footer .copyright { font-size: 0.82rem; }
 }
 footer .list-inline { margin-bottom: 12px; }
-footer .footer-links a { color: rgba(44, 62, 80, 0.75); }
-footer .footer-links a:hover { color: var(--accent); }
+footer .footer-links a { color: var(--text); }
+footer .footer-links a:hover { color: var(--accent-dark); }
 footer .footer-links .fa-inverse { color: #fff; }
 footer .copyright, footer .theme-by { font-size: 0.78rem; }
-footer p.text-muted { color: var(--muted) !important; }
-footer a { color: var(--muted); }
-footer a:hover, footer a:focus { color: var(--text); }
+footer p.text-muted { color: rgba(44, 62, 80, 0.75) !important; }
+footer a { color: var(--text); }
+footer a:hover, footer a:focus { color: #fff; }
 
 /* ---------- search ---------- */
 #beautifuljekyll-search-overlay { background: rgba(255, 255, 255, 0.97); }

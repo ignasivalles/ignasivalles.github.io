@@ -143,13 +143,13 @@ page-col: "#FFFFFF"
 text-col: "#2C3E50"
 link-col: "#9467BD"
 hover-col: "#6F4AA3"
-navbar-col: "#FFFFFF"
+navbar-col: "#93A7ED"
 navbar-text-col: "#2C3E50"
-navbar-border-col: "#EBEBEB"
-footer-col: "#FFFFFF"
-footer-text-col: "#7F8C99"
+navbar-border-col: "#DDDDDD"
+footer-col: "#93A7ED"
+footer-text-col: "#4A5A6A"
 footer-link-col: "#2C3E50"
-footer-hover-col: "#9467BD"
+footer-hover-col: "#FFFFFF"
 
 # Alternatively, the navbar, footer, and page background can be set to an image
 # instead of colour
