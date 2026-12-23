@@ -4,6 +4,8 @@ title: Publications
 #subtitle: Why you'd want to go on a date with me
 ---
 
+<div class="pubs" markdown="1">
+
 Somavilla, R., Garabato, A. N., González-Pola, C., Fernández-Díaz, J. M., **Vallès-Casanova, I.** (2026). Global response of ocean stratification to climatic forcing. AGU Advances 7, e2024AV001614. https://doi.org/10.1029/2024AV001614
 
 **Vallès-Casanova, I.**, Adam, O., Martín-Rey, M. (2025). Influence of Winter Saharan Dust on Equatorial Atlantic Variability. Communications Earth & Environment, 6, 31. https://doi.org/10.1038/s43247-024-01926-2
@@ -29,3 +31,5 @@ Pelegrí, J. L., **Vallès-Casanova, I.**, Orúe-Echevarría, D. (2019). The Gul
 Caldeira, R., Couvelard, X., Vieira, R., Lucas, C., Sala, I., **Vallès-Casanova, I.** (2016). Challenges of building an operational ocean forecasting system for small island regions: Regional to local. Journal of Operational Oceanography, 9(1), 1–12. https://doi.org/10.1080/1755876X.2016.1205304
 
 Frappart, F., Roussel, N., Biancale, R., et al., **Vallès-Casanova, I.** (2015). The 2013 Ibiza Calibration Campaign of Jason-2 and SARAL Altimeters. Marine Geodesy, 38(sup1), 354–369. https://doi.org/10.1080/01490419.2015.1008711 
+
+</div>
