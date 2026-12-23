@@ -274,3 +274,4 @@ footer a:hover, footer a:focus { color: var(--text); }
 }
 .pubs p:hover { border-left-color: var(--accent); }
 .pubs strong { color: var(--text); font-weight: 700; }
+.pubs a { font-weight: 600; overflow-wrap: anywhere; }
