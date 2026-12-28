@@ -6,7 +6,11 @@ title: Publications
 
 <div class="pubs" markdown="1">
 
-Somavilla, R., Garabato, A. N., González-Pola, C., Fernández-Díaz, J. M., **Vallès-Casanova, I.** (2026). Global response of ocean stratification to climatic forcing. AGU Advances 7, e2024AV001614. [doi:10.1029/2024AV001614](https://doi.org/10.1029/2024AV001614){:target="_blank" rel="noopener"}
+Arumi, C., **Vallès-Casanova, I.**, Mazloff, M. R., Hernández-Guerra, A. (2026). A Lagrangian View of Water Contribution and Property Transformation in the Upper Limb of the AMOC Based on GLORYS12v1. Journal of Geophysical Research: Oceans, 131, e2026JC024470. [doi:10.1029/2026JC024470](https://doi.org/10.1029/2026JC024470){:target="_blank" rel="noopener"}
+
+**Vallès-Casanova, I.**, Somavilla, R., Naveira Garabato, A. C., González-Pola, C., Fernández-Díaz, J. M. (2026). Upper-Ocean Structure Biases in CMIP6: Local Surface Forcing vs. Remote Southern Ocean Control. Preprint, ESS Open Archive. [doi:10.22541/essoar.15004227/v1](https://doi.org/10.22541/essoar.15004227/v1){:target="_blank" rel="noopener"}
+
+Somavilla, R., Naveira Garabato, A. C., González-Pola, C., Fernández-Díaz, J. M., **Vallès-Casanova, I.** (2026). Observed Climatic Variability of Global Ocean Stratification. AGU Advances, 7, e2024AV001614. [doi:10.1029/2024AV001614](https://doi.org/10.1029/2024AV001614){:target="_blank" rel="noopener"}
 
 **Vallès-Casanova, I.**, Adam, O., Martín-Rey, M. (2025). Influence of Winter Saharan Dust on Equatorial Atlantic Variability. Communications Earth & Environment, 6, 31. [doi:10.1038/s43247-024-01926-2](https://doi.org/10.1038/s43247-024-01926-2){:target="_blank" rel="noopener"}
 
