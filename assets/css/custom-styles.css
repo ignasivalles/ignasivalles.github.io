@@ -289,3 +289,7 @@ body:has(.home-byline) .intro-header .page-heading { text-align: left; }
 .home-notes-head ~ .posts-list .post-preview > article > span,
 .home-notes-head ~ .posts-list .blog-tags { display: none; }
 @media (max-width: 767px) { .home-byline { margin-bottom: 28px; } }
+
+/* smaller, centred figure (image + caption paragraph) in posts */
+.blog-post .fig-small { max-width: 400px; margin-left: auto; margin-right: auto; }
+.blog-post .fig-small img { width: 100%; height: auto; }
