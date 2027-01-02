@@ -23,4 +23,7 @@ La resposta a aquesta diferència es diu fetch, la distància de mar sobre la qu
 
 Aquestes onades van néixer a l'Atlàntic obert al sur d'Islàndia, a més de mil quilòmetres de la costa, i van viatjar més d'un dia, a uns 50 km/h, fins a trencar al Cantàbric. Que l'onatge pot creuar oceans sencers sense gairebé perdre energia ho va demostrar Walter Munk el 1963 amb estacions repartides entre Nova Zelanda i Alaska. En un experiment de gran lògistica per aquella època, va seguir onades nascudes en temporals de l'oceà Austral durant més de 10.000 quilòmetres a través del Pacífic. L'experiment es pot veure a la pel·lícula [*Waves Across the Pacific*](https://www.youtube.com/watch?v=MX5cKoOm6Pk), una petita joia.
 
+![Les sis estacions de l'experiment de Munk de 1963, entre Nova Zelanda i Alaska](/assets/img/munk-1963-estacions.jpg)
+*Les sis estacions de l'experiment de 1963, al llarg d'un arc de cercle màxim entre Nova Zelanda i Alaska. Figura: Munk (2013), via [Icy Seas](https://icyseas.org/2021/01/11/waves-across-the-pacific/).*
+
 I continua sent una mena d'hipnosi veure aquestes masses d'aigua trencar-se. esclatant en un castell d'escuma blanca. Tota l'energia que el vent ha anat acumulant durant dies sobre milers de quilòmetres d'oceà s'allibera, en pocs segons, contra la costa.
