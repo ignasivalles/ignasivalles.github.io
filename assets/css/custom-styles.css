@@ -276,3 +276,16 @@ footer a:hover, footer a:focus { color: #fff; }
 .pubs p:hover { border-left-color: var(--accent); }
 .pubs strong { color: var(--text); font-weight: 700; }
 .pubs a { font-weight: 600; overflow-wrap: anywhere; }
+
+/* ---------- home ---------- */
+/* home title left-aligned, in line with the post cards */
+body:has(.home-byline) .intro-header .page-heading { text-align: left; }
+.home-byline { font-size: 0.88rem; color: var(--muted); margin: 0 0 40px; }
+.home-notes-head {
+  font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.2px;
+  color: var(--muted); margin: 0 0 14px;
+}
+/* post cards on the home: single author, single tag, so drop both */
+.home-notes-head ~ .posts-list .post-preview > article > span,
+.home-notes-head ~ .posts-list .blog-tags { display: none; }
+@media (max-width: 767px) { .home-byline { margin-bottom: 28px; } }
